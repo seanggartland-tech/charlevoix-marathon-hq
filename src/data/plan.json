@@ -1,0 +1,1722 @@
+{
+  "raceDate": "2027-06-19",
+  "raceName": "Charlevoix Marathon",
+  "startTime": "6:00 AM",
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "Foundation",
+      "start": "2027-01-04",
+      "end": "2027-01-10",
+      "plannedMiles": 6.5,
+      "sessions": [
+        {
+          "id": "w1-tue",
+          "date": "2027-01-05",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Start with 5 min brisk walking; use the week's run/walk ratio; finish with 5 min walking. RPE 3\u20134/10."
+        },
+        {
+          "id": "w1-thu",
+          "date": "2027-01-07",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Same run/walk ratio as the week; no speed work. RPE 3\u20134."
+        },
+        {
+          "id": "w1-fri",
+          "date": "2027-01-08",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Use 4 min run / 1 min walk; walk earlier if breathing or form deteriorates. RPE 3\u20134."
+        },
+        {
+          "id": "w1-sun",
+          "date": "2027-01-10",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 2.0,
+          "description": "Long easy run/walk, 2 mi. Use the current run/walk ratio; walk breaks from the beginning. Finish feeling capable of continuing."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "phase": "Foundation",
+      "start": "2027-01-11",
+      "end": "2027-01-17",
+      "plannedMiles": 7.5,
+      "sessions": [
+        {
+          "id": "w2-tue",
+          "date": "2027-01-12",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Start with 5 min brisk walking; use the week's run/walk ratio; finish with 5 min walking. RPE 3\u20134/10."
+        },
+        {
+          "id": "w2-thu",
+          "date": "2027-01-14",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Same run/walk ratio as the week; no speed work. RPE 3\u20134."
+        },
+        {
+          "id": "w2-fri",
+          "date": "2027-01-15",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. Use 4 min run / 1 min walk; walk earlier if breathing or form deteriorates. RPE 3\u20134."
+        },
+        {
+          "id": "w2-sun",
+          "date": "2027-01-17",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 2.5,
+          "description": "Long easy run/walk, 2.5 mi. Use the current run/walk ratio; walk breaks from the beginning. Finish feeling capable of continuing."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "phase": "Foundation",
+      "start": "2027-01-18",
+      "end": "2027-01-24",
+      "plannedMiles": 8.5,
+      "sessions": [
+        {
+          "id": "w3-tue",
+          "date": "2027-01-19",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. Start with 5 min brisk walking; use the week's run/walk ratio; finish with 5 min walking. RPE 3\u20134/10."
+        },
+        {
+          "id": "w3-thu",
+          "date": "2027-01-21",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Same run/walk ratio as the week; no speed work. RPE 3\u20134."
+        },
+        {
+          "id": "w3-fri",
+          "date": "2027-01-22",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. Use 6 min run / 1 min walk; walk earlier if breathing or form deteriorates. RPE 3\u20134."
+        },
+        {
+          "id": "w3-sun",
+          "date": "2027-01-24",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 3.0,
+          "description": "Long easy run/walk, 3 mi. Use the current run/walk ratio; walk breaks from the beginning. Finish feeling capable of continuing."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "phase": "Foundation",
+      "start": "2027-01-25",
+      "end": "2027-01-31",
+      "plannedMiles": 7.0,
+      "sessions": [
+        {
+          "id": "w4-tue",
+          "date": "2027-01-26",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Start with 5 min brisk walking; use the week's run/walk ratio; finish with 5 min walking. RPE 3\u20134/10."
+        },
+        {
+          "id": "w4-thu",
+          "date": "2027-01-28",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Same run/walk ratio as the week; no speed work. RPE 3\u20134."
+        },
+        {
+          "id": "w4-fri",
+          "date": "2027-01-29",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 1.5,
+          "description": "Easy run/walk, 1.5 mi. Use 6 min run / 1 min walk; walk earlier if breathing or form deteriorates. RPE 3\u20134."
+        },
+        {
+          "id": "w4-sun",
+          "date": "2027-01-31",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 2.5,
+          "description": "Long easy run/walk, 2.5 mi. Use the current run/walk ratio; walk breaks from the beginning. Finish feeling capable of continuing."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "phase": "Foundation",
+      "start": "2027-02-01",
+      "end": "2027-02-07",
+      "plannedMiles": 9.5,
+      "sessions": [
+        {
+          "id": "w5-tue",
+          "date": "2027-02-02",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. Start with 5 min brisk walking; use the week's run/walk ratio; finish with 5 min walking. RPE 3\u20134/10."
+        },
+        {
+          "id": "w5-thu",
+          "date": "2027-02-04",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. If fully comfortable, finish with 4 \u00d7 15-sec relaxed quicker strides on clear, flat ground, walking 60\u201390 sec between. Otherwise all easy."
+        },
+        {
+          "id": "w5-fri",
+          "date": "2027-02-05",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. Use 8 min run / 1 min walk; walk earlier if breathing or form deteriorates. RPE 3\u20134."
+        },
+        {
+          "id": "w5-sun",
+          "date": "2027-02-07",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 3.5,
+          "description": "Long easy run/walk, 3.5 mi. Use the current run/walk ratio; walk breaks from the beginning. Finish feeling capable of continuing."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "phase": "Foundation",
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "plannedMiles": 10.5,
+      "sessions": [
+        {
+          "id": "w6-tue",
+          "date": "2027-02-09",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. Start with 5 min brisk walking; use the week's run/walk ratio; finish with 5 min walking. RPE 3\u20134/10."
+        },
+        {
+          "id": "w6-thu",
+          "date": "2027-02-11",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 2.5,
+          "description": "Easy run/walk, 2.5 mi. If fully comfortable, finish with 4 \u00d7 15-sec relaxed quicker strides on clear, flat ground, walking 60\u201390 sec between. Otherwise all easy."
+        },
+        {
+          "id": "w6-fri",
+          "date": "2027-02-12",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy run/walk, 2 mi. Use 10 min run / 1 min walk; walk earlier if breathing or form deteriorates. RPE 3\u20134."
+        },
+        {
+          "id": "w6-sun",
+          "date": "2027-02-14",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 4.0,
+          "description": "Long easy run/walk, 4 mi. Use the current run/walk ratio; walk breaks from the beginning. Finish feeling capable of continuing."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "phase": "Aerobic development",
+      "start": "2027-02-15",
+      "end": "2027-02-21",
+      "plannedMiles": 12.0,
+      "sessions": [
+        {
+          "id": "w7-tue",
+          "date": "2027-02-16",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 2.5,
+          "description": "Easy aerobic run, 2.5 mi. Conversational effort (RPE 3\u20134). Walk breaks are allowed; keep the effort even."
+        },
+        {
+          "id": "w7-thu",
+          "date": "2027-02-18",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 2.0,
+          "description": "Easy run, 2 mi. Include 4 \u00d7 20-sec relaxed strides near the end only if legs feel good; full walking recovery. Not sprints."
+        },
+        {
+          "id": "w7-fri",
+          "date": "2027-02-19",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 2.5,
+          "description": "Easy aerobic run, 2.5 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w7-sun",
+          "date": "2027-02-21",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 5.0,
+          "description": "Long easy run, 5 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "phase": "Aerobic development",
+      "start": "2027-02-22",
+      "end": "2027-02-28",
+      "plannedMiles": 10.0,
+      "sessions": [
+        {
+          "id": "w8-tue",
+          "date": "2027-02-23",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy aerobic run, 2 mi. Conversational effort (RPE 3\u20134). Walk breaks are allowed; keep the effort even."
+        },
+        {
+          "id": "w8-thu",
+          "date": "2027-02-25",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 2.0,
+          "description": "Easy run, 2 mi. Include 4 \u00d7 20-sec relaxed strides near the end only if legs feel good; full walking recovery. Not sprints."
+        },
+        {
+          "id": "w8-fri",
+          "date": "2027-02-26",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy aerobic run, 2 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w8-sun",
+          "date": "2027-02-28",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 4.0,
+          "description": "Long easy run, 4 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "phase": "Aerobic development",
+      "start": "2027-03-01",
+      "end": "2027-03-07",
+      "plannedMiles": 14.5,
+      "sessions": [
+        {
+          "id": "w9-tue",
+          "date": "2027-03-02",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Conversational effort (RPE 3\u20134). Walk breaks are allowed; keep the effort even."
+        },
+        {
+          "id": "w9-thu",
+          "date": "2027-03-04",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 2.5,
+          "description": "Quality session, 2.5 mi total including warm-up/cool-down. 6 \u00d7 1 min steady / 2 min easy. All faster portions controlled (RPE 6\u20137), never all-out."
+        },
+        {
+          "id": "w9-fri",
+          "date": "2027-03-05",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w9-sun",
+          "date": "2027-03-07",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 6.0,
+          "description": "Long easy run, 6 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "phase": "Aerobic development",
+      "start": "2027-03-08",
+      "end": "2027-03-14",
+      "plannedMiles": 16.0,
+      "sessions": [
+        {
+          "id": "w10-tue",
+          "date": "2027-03-09",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Conversational effort (RPE 3\u20134). Walk breaks are allowed; keep the effort even."
+        },
+        {
+          "id": "w10-thu",
+          "date": "2027-03-11",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 3.0,
+          "description": "Quality session, 3 mi total including warm-up/cool-down. 5 \u00d7 2 min steady / 2 min easy. All faster portions controlled (RPE 6\u20137), never all-out."
+        },
+        {
+          "id": "w10-fri",
+          "date": "2027-03-12",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w10-sun",
+          "date": "2027-03-14",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 7.0,
+          "description": "Long easy run, 7 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "phase": "Aerobic development",
+      "start": "2027-03-15",
+      "end": "2027-03-21",
+      "plannedMiles": 17.5,
+      "sessions": [
+        {
+          "id": "w11-tue",
+          "date": "2027-03-16",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 3.5,
+          "description": "Easy aerobic run, 3.5 mi. Conversational effort (RPE 3\u20134). Walk breaks are allowed; keep the effort even."
+        },
+        {
+          "id": "w11-thu",
+          "date": "2027-03-18",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 3.0,
+          "description": "Quality session, 3 mi total including warm-up/cool-down. 4 \u00d7 3 min comfortably hard / 2 min easy. All faster portions controlled (RPE 6\u20137), never all-out."
+        },
+        {
+          "id": "w11-fri",
+          "date": "2027-03-19",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w11-sun",
+          "date": "2027-03-21",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 8.0,
+          "description": "Long easy run, 8 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "phase": "Aerobic development",
+      "start": "2027-03-22",
+      "end": "2027-03-28",
+      "plannedMiles": 14.5,
+      "sessions": [
+        {
+          "id": "w12-tue",
+          "date": "2027-03-23",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Conversational effort (RPE 3\u20134). Walk breaks are allowed; keep the effort even."
+        },
+        {
+          "id": "w12-thu",
+          "date": "2027-03-25",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 2.5,
+          "description": "Quality session, 2.5 mi total including warm-up/cool-down. Easy cutback run; no workout. All faster portions controlled (RPE 6\u20137), never all-out."
+        },
+        {
+          "id": "w12-fri",
+          "date": "2027-03-26",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w12-sun",
+          "date": "2027-03-28",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 6.0,
+          "description": "Long easy run, 6 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "phase": "Marathon development",
+      "start": "2027-03-29",
+      "end": "2027-04-04",
+      "plannedMiles": 19.5,
+      "sessions": [
+        {
+          "id": "w13-tue",
+          "date": "2027-03-30",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Relaxed conversational pace. Focus on smooth form and even effort; no pace chasing."
+        },
+        {
+          "id": "w13-thu",
+          "date": "2027-04-01",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 3.0,
+          "description": "Quality session, 3 mi total including warm-up/cool-down. 3 \u00d7 5 min tempo / 3 min easy. Tempo = controlled, short-phrase effort (RPE 6\u20137); warm up 10\u201315 min and cool down."
+        },
+        {
+          "id": "w13-fri",
+          "date": "2027-04-02",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.5,
+          "description": "Easy aerobic run, 3.5 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w13-sun",
+          "date": "2027-04-04",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 9.0,
+          "description": "Long easy run, 9 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "phase": "Marathon development",
+      "start": "2027-04-05",
+      "end": "2027-04-11",
+      "plannedMiles": 20.5,
+      "sessions": [
+        {
+          "id": "w14-tue",
+          "date": "2027-04-06",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Relaxed conversational pace. Focus on smooth form and even effort; no pace chasing."
+        },
+        {
+          "id": "w14-thu",
+          "date": "2027-04-08",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 3.5,
+          "description": "Quality session, 3.5 mi total including warm-up/cool-down. 6 \u00d7 2 min uphill at controlled effort; walk/jog down. Tempo = controlled, short-phrase effort (RPE 6\u20137); warm up 10\u201315 min and cool down."
+        },
+        {
+          "id": "w14-fri",
+          "date": "2027-04-09",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w14-sun",
+          "date": "2027-04-11",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 10.0,
+          "description": "Long easy run, 10 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "phase": "Marathon development",
+      "start": "2027-04-12",
+      "end": "2027-04-18",
+      "plannedMiles": 22.5,
+      "sessions": [
+        {
+          "id": "w15-tue",
+          "date": "2027-04-13",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Relaxed conversational pace. Focus on smooth form and even effort; no pace chasing."
+        },
+        {
+          "id": "w15-thu",
+          "date": "2027-04-15",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 4.0,
+          "description": "Quality session, 4 mi total including warm-up/cool-down. 2 \u00d7 10 min tempo / 4 min easy. Tempo = controlled, short-phrase effort (RPE 6\u20137); warm up 10\u201315 min and cool down."
+        },
+        {
+          "id": "w15-fri",
+          "date": "2027-04-16",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.5,
+          "description": "Easy aerobic run, 3.5 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w15-sun",
+          "date": "2027-04-18",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 11.0,
+          "description": "Long easy run, 11 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "phase": "Marathon development",
+      "start": "2027-04-19",
+      "end": "2027-04-25",
+      "plannedMiles": 17.5,
+      "sessions": [
+        {
+          "id": "w16-tue",
+          "date": "2027-04-20",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 3.5,
+          "description": "Easy aerobic run, 3.5 mi. Relaxed conversational pace. Focus on smooth form and even effort; no pace chasing."
+        },
+        {
+          "id": "w16-thu",
+          "date": "2027-04-22",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 3.0,
+          "description": "Quality session, 3 mi total including warm-up/cool-down. Easy cutback run; no workout. Tempo = controlled, short-phrase effort (RPE 6\u20137); warm up 10\u201315 min and cool down."
+        },
+        {
+          "id": "w16-fri",
+          "date": "2027-04-23",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w16-sun",
+          "date": "2027-04-25",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 8.0,
+          "description": "Long easy run, 8 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "phase": "Marathon development",
+      "start": "2027-04-26",
+      "end": "2027-05-02",
+      "plannedMiles": 24.0,
+      "sessions": [
+        {
+          "id": "w17-tue",
+          "date": "2027-04-27",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 4.5,
+          "description": "Easy aerobic run, 4.5 mi. Relaxed conversational pace. Focus on smooth form and even effort; no pace chasing."
+        },
+        {
+          "id": "w17-thu",
+          "date": "2027-04-29",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 4.0,
+          "description": "Quality session, 4 mi total including warm-up/cool-down. 3 \u00d7 8 min tempo / 3 min easy. Tempo = controlled, short-phrase effort (RPE 6\u20137); warm up 10\u201315 min and cool down."
+        },
+        {
+          "id": "w17-fri",
+          "date": "2027-04-30",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.5,
+          "description": "Easy aerobic run, 3.5 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w17-sun",
+          "date": "2027-05-02",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 12.0,
+          "description": "Long easy run, 12 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "phase": "Marathon development",
+      "start": "2027-05-03",
+      "end": "2027-05-09",
+      "plannedMiles": 27.0,
+      "sessions": [
+        {
+          "id": "w18-tue",
+          "date": "2027-05-04",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 5.0,
+          "description": "Easy aerobic run, 5 mi. Relaxed conversational pace. Focus on smooth form and even effort; no pace chasing."
+        },
+        {
+          "id": "w18-thu",
+          "date": "2027-05-06",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 4.0,
+          "description": "Quality session, 4 mi total including warm-up/cool-down. 5 \u00d7 3 min comfortably hard / 2 min easy. Tempo = controlled, short-phrase effort (RPE 6\u20137); warm up 10\u201315 min and cool down."
+        },
+        {
+          "id": "w18-fri",
+          "date": "2027-05-07",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w18-sun",
+          "date": "2027-05-09",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 14.0,
+          "description": "Long easy run, 14 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 19,
+      "phase": "Peak / race-specific",
+      "start": "2027-05-10",
+      "end": "2027-05-16",
+      "plannedMiles": 29.5,
+      "sessions": [
+        {
+          "id": "w19-tue",
+          "date": "2027-05-11",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 5.0,
+          "description": "Easy aerobic run, 5 mi. Keep this genuinely easy after the prior week's load. RPE 3\u20134."
+        },
+        {
+          "id": "w19-thu",
+          "date": "2027-05-13",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 4.5,
+          "description": "Marathon-development session, 4.5 mi total. 2 mi easy, then 3 \u00d7 1 mi at controlled steady effort (not target marathon pace unless validated), 3 min easy jog/walk recoveries, cool down."
+        },
+        {
+          "id": "w19-fri",
+          "date": "2027-05-14",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w19-sun",
+          "date": "2027-05-16",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 16.0,
+          "description": "Long easy run, 16 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "phase": "Peak / race-specific",
+      "start": "2027-05-17",
+      "end": "2027-05-23",
+      "plannedMiles": 22.5,
+      "sessions": [
+        {
+          "id": "w20-tue",
+          "date": "2027-05-18",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Keep this genuinely easy after the prior week's load. RPE 3\u20134."
+        },
+        {
+          "id": "w20-thu",
+          "date": "2027-05-20",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 3.5,
+          "description": "Cutback quality session, 3.5 mi total. Easy aerobic running with 4 \u00d7 20-sec relaxed strides only if fully recovered."
+        },
+        {
+          "id": "w20-fri",
+          "date": "2027-05-21",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w20-sun",
+          "date": "2027-05-23",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 12.0,
+          "description": "Long easy run, 12 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "phase": "Peak / race-specific",
+      "start": "2027-05-24",
+      "end": "2027-05-30",
+      "plannedMiles": 32.0,
+      "sessions": [
+        {
+          "id": "w21-tue",
+          "date": "2027-05-25",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 5.0,
+          "description": "Easy aerobic run, 5 mi. Keep this genuinely easy after the prior week's load. RPE 3\u20134."
+        },
+        {
+          "id": "w21-thu",
+          "date": "2027-05-27",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 5.0,
+          "description": "Race-specific session, 5 mi total. 2 mi easy, 3 mi steady at RPE 5\u20136 (not a time trial), then easy cool-down. Skip steady segment if fatigued."
+        },
+        {
+          "id": "w21-fri",
+          "date": "2027-05-28",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w21-sun",
+          "date": "2027-05-30",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 18.0,
+          "description": "Long easy run, 18 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "phase": "Taper",
+      "start": "2027-05-31",
+      "end": "2027-06-06",
+      "plannedMiles": 27.0,
+      "sessions": [
+        {
+          "id": "w22-tue",
+          "date": "2027-06-01",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 5.0,
+          "description": "Easy taper run, 5 mi. Relaxed, comfortable effort. Finish feeling fresher than when you started."
+        },
+        {
+          "id": "w22-thu",
+          "date": "2027-06-03",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 4.0,
+          "description": "Taper session, 4 mi total. Easy running with 4 \u00d7 20-sec relaxed strides; full recovery."
+        },
+        {
+          "id": "w22-fri",
+          "date": "2027-06-04",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy aerobic run, 4 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w22-sun",
+          "date": "2027-06-06",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 14.0,
+          "description": "Long easy run, 14 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "phase": "Taper",
+      "start": "2027-06-07",
+      "end": "2027-06-13",
+      "plannedMiles": 20.0,
+      "sessions": [
+        {
+          "id": "w23-tue",
+          "date": "2027-06-08",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 4.0,
+          "description": "Easy taper run, 4 mi. Relaxed, comfortable effort. Finish feeling fresher than when you started."
+        },
+        {
+          "id": "w23-thu",
+          "date": "2027-06-10",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 3.0,
+          "description": "Taper session, 3 mi total. Easy only; include 3 \u00d7 1 min at planned comfortable race effort only if feeling fresh."
+        },
+        {
+          "id": "w23-fri",
+          "date": "2027-06-11",
+          "day": "Fri",
+          "type": "Easy",
+          "plannedMiles": 3.0,
+          "description": "Easy aerobic run, 3 mi. Flat route, conversational effort. Keep this short and easy before Sunday's long run."
+        },
+        {
+          "id": "w23-sun",
+          "date": "2027-06-13",
+          "day": "Sun",
+          "type": "Long",
+          "plannedMiles": 10.0,
+          "description": "Long easy run, 10 mi. Conversational effort (RPE 3\u20134); planned walk breaks are acceptable. Practice fueling once duration exceeds 75\u201390 min."
+        }
+      ]
+    },
+    {
+      "week": 24,
+      "phase": "Taper",
+      "start": "2027-06-14",
+      "end": "2027-06-20",
+      "plannedMiles": 30.2,
+      "sessions": [
+        {
+          "id": "w24-tue",
+          "date": "2027-06-15",
+          "day": "Tue",
+          "type": "Easy",
+          "plannedMiles": 2.0,
+          "description": "Easy taper run, 2 mi. Relaxed, comfortable effort. Finish feeling fresher than when you started."
+        },
+        {
+          "id": "w24-thu",
+          "date": "2027-06-17",
+          "day": "Thu",
+          "type": "Aerobic / quality",
+          "plannedMiles": 2.0,
+          "description": "Race-week shakeout, 2 mi. Easy conversational running. No workout, no strides required."
+        },
+        {
+          "id": "race-2027",
+          "date": "2027-06-19",
+          "day": "Sat",
+          "type": "Race",
+          "plannedMiles": 26.2,
+          "description": "Charlevoix Marathon. Race-day start listed in the workbook: 6:00 AM. Follow the practiced pacing and fueling plan; prioritize a controlled start."
+        }
+      ]
+    }
+  ],
+  "runLogTemplate": [
+    {
+      "date": "2027-01-05",
+      "week": 1,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-07",
+      "week": 1,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-08",
+      "week": 1,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-10",
+      "week": 1,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-01-12",
+      "week": 2,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-14",
+      "week": 2,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-15",
+      "week": 2,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-01-17",
+      "week": 2,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 2.5
+    },
+    {
+      "date": "2027-01-19",
+      "week": 3,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-01-21",
+      "week": 3,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-22",
+      "week": 3,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-01-24",
+      "week": 3,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-01-26",
+      "week": 4,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-28",
+      "week": 4,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-29",
+      "week": 4,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 1.5
+    },
+    {
+      "date": "2027-01-31",
+      "week": 4,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 2.5
+    },
+    {
+      "date": "2027-02-02",
+      "week": 5,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-04",
+      "week": 5,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-05",
+      "week": 5,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-07",
+      "week": 5,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-02-09",
+      "week": 6,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-11",
+      "week": 6,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 2.5
+    },
+    {
+      "date": "2027-02-12",
+      "week": 6,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-14",
+      "week": 6,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-02-16",
+      "week": 7,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 2.5
+    },
+    {
+      "date": "2027-02-18",
+      "week": 7,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-19",
+      "week": 7,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 2.5
+    },
+    {
+      "date": "2027-02-21",
+      "week": 7,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 5.0
+    },
+    {
+      "date": "2027-02-23",
+      "week": 8,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-25",
+      "week": 8,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-26",
+      "week": 8,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-02-28",
+      "week": 8,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-03-02",
+      "week": 9,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-04",
+      "week": 9,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 2.5
+    },
+    {
+      "date": "2027-03-05",
+      "week": 9,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-07",
+      "week": 9,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 6.0
+    },
+    {
+      "date": "2027-03-09",
+      "week": 10,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-11",
+      "week": 10,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-12",
+      "week": 10,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-14",
+      "week": 10,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 7.0
+    },
+    {
+      "date": "2027-03-16",
+      "week": 11,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-03-18",
+      "week": 11,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-19",
+      "week": 11,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-21",
+      "week": 11,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 8.0
+    },
+    {
+      "date": "2027-03-23",
+      "week": 12,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-25",
+      "week": 12,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 2.5
+    },
+    {
+      "date": "2027-03-26",
+      "week": 12,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-03-28",
+      "week": 12,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 6.0
+    },
+    {
+      "date": "2027-03-30",
+      "week": 13,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-04-01",
+      "week": 13,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-04-02",
+      "week": 13,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-04-04",
+      "week": 13,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 9.0
+    },
+    {
+      "date": "2027-04-06",
+      "week": 14,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-04-08",
+      "week": 14,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-04-09",
+      "week": 14,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-04-11",
+      "week": 14,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 10.0
+    },
+    {
+      "date": "2027-04-13",
+      "week": 15,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-04-15",
+      "week": 15,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-04-16",
+      "week": 15,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-04-18",
+      "week": 15,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 11.0
+    },
+    {
+      "date": "2027-04-20",
+      "week": 16,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-04-22",
+      "week": 16,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-04-23",
+      "week": 16,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-04-25",
+      "week": 16,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 8.0
+    },
+    {
+      "date": "2027-04-27",
+      "week": 17,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 4.5
+    },
+    {
+      "date": "2027-04-29",
+      "week": 17,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-04-30",
+      "week": 17,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-05-02",
+      "week": 17,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 12.0
+    },
+    {
+      "date": "2027-05-04",
+      "week": 18,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 5.0
+    },
+    {
+      "date": "2027-05-06",
+      "week": 18,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-05-07",
+      "week": 18,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-05-09",
+      "week": 18,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 14.0
+    },
+    {
+      "date": "2027-05-11",
+      "week": 19,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 5.0
+    },
+    {
+      "date": "2027-05-13",
+      "week": 19,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 4.5
+    },
+    {
+      "date": "2027-05-14",
+      "week": 19,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-05-16",
+      "week": 19,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 16.0
+    },
+    {
+      "date": "2027-05-18",
+      "week": 20,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-05-20",
+      "week": 20,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 3.5
+    },
+    {
+      "date": "2027-05-21",
+      "week": 20,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-05-23",
+      "week": 20,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 12.0
+    },
+    {
+      "date": "2027-05-25",
+      "week": 21,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 5.0
+    },
+    {
+      "date": "2027-05-27",
+      "week": 21,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 5.0
+    },
+    {
+      "date": "2027-05-28",
+      "week": 21,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-05-30",
+      "week": 21,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 18.0
+    },
+    {
+      "date": "2027-06-01",
+      "week": 22,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 5.0
+    },
+    {
+      "date": "2027-06-03",
+      "week": 22,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-06-04",
+      "week": 22,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-06-06",
+      "week": 22,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 14.0
+    },
+    {
+      "date": "2027-06-08",
+      "week": 23,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 4.0
+    },
+    {
+      "date": "2027-06-10",
+      "week": 23,
+      "day": "Thu",
+      "type": "Quality / aerobic",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-06-11",
+      "week": 23,
+      "day": "Fri",
+      "type": "Easy",
+      "plannedMiles": 3.0
+    },
+    {
+      "date": "2027-06-13",
+      "week": 23,
+      "day": "Sun",
+      "type": "Long",
+      "plannedMiles": 10.0
+    },
+    {
+      "date": "2027-06-15",
+      "week": 24,
+      "day": "Tue",
+      "type": "Easy",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-06-17",
+      "week": 24,
+      "day": "Thu",
+      "type": "Easy shakeout",
+      "plannedMiles": 2.0
+    },
+    {
+      "date": "2027-06-19",
+      "week": 24,
+      "day": "Sat",
+      "type": "RACE",
+      "plannedMiles": 26.2
+    }
+  ],
+  "guideSections": [
+    {
+      "title": "Start here",
+      "body": "This is a structured starting framework, not medical clearance or a guarantee of marathon readiness. Your stated baseline is approximately one mile at 9:45/mile before needing to walk. Prioritize relaxed run/walk consistency and gradual adaptation. Do not force the calendar. Stop and seek medical care for chest pain, fainting, unusual breathlessness, or new severe pain. Persistent focal bone pain, worsening tendon pain, or altered gait warrants stopping and assessment."
+    },
+    {
+      "title": "Effort and pacing",
+      "body": "Easy effort is RPE 3\u20134/10 and should allow full sentences. Steady effort is RPE 5\u20136/10. Tempo/threshold is RPE 6\u20137/10 and belongs only in later quality sessions after a base is established. Hard effort is not prescribed. Easy pace is defined by breathing and talk test, not a pace target. Slow down or walk if you cannot speak in full sentences."
+    },
+    {
+      "title": "Run/walk progression",
+      "body": "Weeks 1\u20132: 4 min run / 1 min walk. Weeks 3\u20134: 6 min run / 1 min walk. Week 5: 8 min run / 1 min walk. Week 6: 10 min run / 1 min walk. Week 7 onward: run easy; walk breaks remain welcome. Walk proactively, not only when exhausted."
+    },
+    {
+      "title": "Winter and outdoor safety",
+      "body": "Run outside on clear, predictable surfaces. Use a treadmill when roads are snow-covered, icy, freezing-rain slick, or visibility is poor. Never do intervals on ice or uncertain footing. Wear reflective gear and a headlamp in low light; use moisture-wicking layers, gloves, and a hat. Shorten or move indoors for numbness, loss of dexterity, uncontrolled shivering, wheezing, or unsafe wind chill."
+    },
+    {
+      "title": "Course preparation",
+      "body": "The workbook describes downtown Park Avenue start/finish, Lake Michigan shoreline running, and a crushed-granite trail section through Fisherman's Island State Park. Later in the build, include safe packed-gravel running when available; keep most mileage on predictable surfaces. Avoid technical trails or uneven footing when tired. Verify current course details with race organizers before race day."
+    },
+    {
+      "title": "Fueling and hydration",
+      "body": "Practice fueling during longer runs, especially once duration exceeds 75\u201390 minutes. Test the products, timing, and hydration strategy you intend to use on race day. Do not introduce unfamiliar foods or supplements on race morning."
+    },
+    {
+      "title": "Race week and race day",
+      "body": "Taper by reducing training stress and protecting recovery. Prepare gear, route logistics, fueling, and hydration in advance. Start conservatively and use the pacing strategy proven in training."
+    },
+    {
+      "title": "Recovery rules",
+      "body": "Repeat or reduce a week if easy pace becomes harder at the same effort, sleep or motivation deteriorates, soreness persists beyond 48 hours, or your gait changes. Stop for sharp or focal pain. Do not increase distance and intensity in the same week unless the plan explicitly calls for a small controlled workout."
+    },
+    {
+      "title": "Fueling and hydration",
+      "body": "Do not make every run fasted. Short easy runs may be done before breakfast or after a light snack if you feel well, but quality sessions and long runs should be fueled. For runs longer than about 75\u201390 minutes, practice carbohydrate intake early. Workbook starting guidance: under 60 minutes\u2014water to thirst and normal meals; 60\u201390 minutes\u2014practice small carbohydrate amounts if needed; 90 minutes\u20132.5 hours\u201430\u201360 g carbohydrate per hour, building tolerance gradually; over 2.5 hours\u2014progress toward 60\u201390 g/hour only if tolerated and practiced. Practice the exact gels, drinks and timing intended for race day. Hydrate to thirst and personal sweat losses; avoid forcing excessive plain water. After long runs, eat a normal meal containing carbohydrate, protein and fluids."
+    },
+    {
+      "title": "Race-week checklist",
+      "body": "Reduce running volume; do not try to gain fitness in the final week. Use familiar shoes, socks, breakfast, gels and clothing. Prepare for the 6:00 AM start and practice early-morning fueling during the build. Check the official race website for current course, aid-station and schedule details. If injured, ill or not adequately prepared, do not start just to preserve a goal."
+    },
+    {
+      "title": "Race-day pacing",
+      "body": "Do not start at 8:00/mile simply because that is the stretch-goal pace. Choose a pace/effort plan based on the May checkpoints. If completion is the priority, a planned run/walk strategy from the beginning is better than waiting until exhaustion. A 1:40\u20131:45 half-marathon is a rough indicator sometimes associated with a 3:30 attempt, not a guarantee; also consider weekly volume, consistent long runs and controlled marathon-pace segments. If those markers are absent, choose a conservative completion strategy or reconsider the distance/date rather than forcing the pace."
+    },
+    {
+      "title": "Course and official information",
+      "body": "The workbook describes a downtown Park Avenue start/finish, Lake Michigan shoreline running and a crushed-granite trail through Fisherman\u2019s Island State Park. It lists a 6:00 AM marathon start and aid stations roughly every 1.5 miles. Verify the current course, aid stations, schedule and final instructions with the organizers at charlevoixmarathon.com before race day."
+    }
+  ],
+  "checkpoints": [
+    {
+      "date": "2027-02-28",
+      "label": "Week 8: comfortable 5K completion"
+    },
+    {
+      "date": "2027-03-28",
+      "label": "Week 12: comfortable 10K completion"
+    },
+    {
+      "date": "2027-05-02",
+      "label": "Week 17: controlled 10K assessment"
+    },
+    {
+      "date": "2027-05-23",
+      "label": "Week 20: half-marathon-distance endurance assessment"
+    },
+    {
+      "date": "2027-05-30",
+      "label": "Week 21: peak long-run readiness"
+    }
+  ]
+}
